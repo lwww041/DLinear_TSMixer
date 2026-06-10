@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Tensorflow/Keras
+*.h5
+*.pb
+*.hdf5
+
+# Checkpoints (排除所有模型权重文件)
+checkpoints/
+*.weights.h5
+
+# 数据集 (排除大文件，但允许提交小样本)
+dataset/ETT*
+dataset/electricity.csv
+dataset/exchange_rate.csv
+dataset/illness.csv
+dataset/traffic.csv
+dataset/weather.csv
+# 保留小样本数据集示例
+!dataset/example_*.csv
+!dataset/sample_*.csv
+
+# 搜索结果 (排除，但允许提交摘要)
+search_results/
+!search_results/*.csv
+!search_results/summary_*.txt
+!search_results/best_params.json
+
+# 实验结果 (保留，便于追踪)
+# result.csv - 保留，包含实验结果
+# 如果文件过大可以排除
+# result.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+~$*  # Word temporary files
+
+# 压缩文件 (已下载的zip包)
+*.zip
+*.tar.gz
+
+# 参数搜索脚本输出 (保留脚本本身，排除输出)
+*.ps1
+# 如需排除输出文件可以添加
+# *.out

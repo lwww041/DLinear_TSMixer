@@ -1,0 +1,2 @@
+data,model,seq_len,pred_len,lr,mse,mae,mape,msmape,val_mse,val_mae,train_mse,train_mae,training_time,norm_type,activation,n_block,dropout,ff_dim
+weather,tsmixer,336,96,0.0001,0.15364322066307068,0.228117436170578,618.2456665039062,41.86317825317383,0.37368109822273254,0.28430476784706116,0.3838564157485962,0.2985449731349945,535.9796028137207,L,relu,4,0.3,32
